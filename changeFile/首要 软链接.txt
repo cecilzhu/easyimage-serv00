@@ -1,0 +1,6 @@
+[Cecil@s5]:<~/domains/eamon.zone.id/public_html/usr/home/Cecil/domains/eamon.zone.id>
+$ ln -s /usr/home/Cecil/domains/eamon.zone.id/public_html public_html
+
+
+
+在~/domains/eamon.zone.id/public_html/usr/home/Cecil/domains/eamon.zone.id/public_html路径下的所有修改，均指向~/domains/eamon.zone.id/public_html/
